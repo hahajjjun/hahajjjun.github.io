@@ -54,7 +54,7 @@ Study **generative processes** of high-throughput biomedical measurements.
 - [Anatomy of biological sequence modeling](https://hahajjjun.github.io/annotated%20bi/2026/01/03/anatomy-of-bsm.html)
 - [Human-machine interface in biological measurements: a case study of CSDE](https://hahajjjun.github.io/annotated%20bi/2026/02/25/CSDE.html)
 - [Intrinsic-hoc methods](https://hahajjjun.github.io/research/2026/08/24/intrinsic-hoc.html)
-- [Linear models](https://hahajjjun.github.io/research/2026/11/06/liner-models.html)
+- [Linear models](https://hahajjjun.github.io/research/2026/12/12/linear-models.html)
 
 **Computational** Medicine
 - [Where and what for large volume medical images](https://hahajjjun.github.io/research/2026/05/16/where-and-what.html)
