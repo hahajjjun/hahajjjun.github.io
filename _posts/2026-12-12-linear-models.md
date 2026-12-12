@@ -3,7 +3,7 @@ layout: post
 title:  "Linear Models"
 subtitle: ""
 excerpt_separator: "<!--more-->"
-date:	2026-11-06
+date:	2026-12-12
 comments: true
 categories: ["Research"]
 ---
