@@ -27,22 +27,22 @@ Study **generative processes** of high-throughput biomedical measurements.
 ---
 
 ## Awards and Honors
-- Silver medal, [International Chemistry Olympiad (IChO)](https://icho2020.tubitak.gov.tr/) `Jun 2020`
-- Severance Academic Award `May 2022`
-- Severance Academic Award `May 2023`
-- New Il Han Best Poster Award, Yonsei Medical Students' Colloquium `Sep 2023`
-- Best Oral Presentation Award, Biomedical Science Research Festival `Nov 2024`
-- Creativity Award ([MoodStream](https://sites.google.com/view/mood-stream), Commendation of Air Force Chief of Staff (Personnel)), ROKAF startup challenge `May 2026`
+
 - Best Oral Presentation Award, Pre-PS(physician-scientist) Symposium `Nov 2026`
+- Creativity Award ([MoodStream](https://sites.google.com/view/mood-stream), Commendation of Air Force Chief of Staff (Personnel)), ROKAF startup challenge `May 2026`
+- Best Oral Presentation Award, Biomedical Science Research Festival `Nov 2024`
+- New Il Han Best Poster Award, Yonsei Medical Students' Colloquium `Sep 2023`
+- Severance Academic Award `May 2023`
+- Severance Academic Award `May 2022`
+- Silver medal, [International Chemistry Olympiad (IChO)](https://icho2020.tubitak.gov.tr/) `Jun 2020`
 
 ---
 
 ## Outside the lab
 
-
-- [Neural Architecture Search on Quantum Circuits](http://github.com/hahajjjun/Quantum-Neural-Architecture-Search) `Jun 2022`
-- [Online Learning Framework for Infant's Facial Expression Recognition](https://github.com/hahajjjun/InfantinO) `Dec 2022`
 - [Continuous Quantification of Mental Health via MoodStream](https://sites.google.com/view/mood-stream) `Apr 2026`
+- [Online Learning Framework for Infant's Facial Expression Recognition](https://github.com/hahajjjun/InfantinO) `Dec 2022`
+- [Neural Architecture Search on Quantum Circuits](http://github.com/hahajjjun/Quantum-Neural-Architecture-Search) `Jun 2022`
 
 ---
 
@@ -54,6 +54,7 @@ Study **generative processes** of high-throughput biomedical measurements.
 - [Anatomy of biological sequence modeling](https://hahajjjun.github.io/annotated%20bi/2026/01/03/anatomy-of-bsm.html)
 - [Human-machine interface in biological measurements: a case study of CSDE](https://hahajjjun.github.io/annotated%20bi/2026/02/25/CSDE.html)
 - [Intrinsic-hoc methods](https://hahajjjun.github.io/research/2026/08/24/intrinsic-hoc.html)
+- [Linear models](https://hahajjjun.github.io/research/2026/11/06/liner-models.html)
 
 **Computational** Medicine
 - [Where and what for large volume medical images](https://hahajjjun.github.io/research/2026/05/16/where-and-what.html)
